@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DoFlow — Task Manager</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="app">
+
+  <div class="header">
+    <div class="header-top">
+      <span class="logo">DoFlow ✦</span>
+      <span class="date-badge" id="dateBadge"></span>
+    </div>
+    <p class="subtitle">Stay focused. Ship things.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-num total" id="totalNum">0</span><span class="stat-label">Total</span></div>
+    <div class="stat"><span class="stat-num done" id="doneNum">0</span><span class="stat-label">Done</span></div>
+    <div class="stat"><span class="stat-num left" id="leftNum">0</span><span class="stat-label">Left</span></div>
+  </div>
+
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+
+  <div class="input-row">
+    <input class="task-input" id="taskInput" placeholder="Add a new task…" maxlength="120" />
+    <select class="priority-select" id="prioSelect">
+      <option value="low">🟢 Low</option>
+      <option value="medium" selected>🟡 Med</option>
+      <option value="high">🔴 High</option>
+    </select>
+    <button class="add-btn" id="addBtn" title="Add task">+</button>
+  </div>
+
+  <div class="filter-row">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="active">Active</button>
+    <button class="filter-btn" data-filter="completed">Done</button>
+    <button class="filter-btn" data-filter="high">🔴 High</button>
+  </div>
+
+  <div class="task-list" id="taskList"></div>
+
+  <div class="footer-row">
+    <button class="clear-btn" id="clearBtn">Clear completed</button>
+  </div>
+
+</div>
+<script src="script.js"></script>s
+</body>
+</html>
